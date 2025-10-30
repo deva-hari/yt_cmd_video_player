@@ -1,40 +1,48 @@
-
 # YT Command Video Player
 
-A simple command-line tool to search and play YouTube videos.
+A feature-rich, command-line YouTube player written in Python. It allows users to search for and play YouTube videos and playlists directly from the terminal. The script is designed to be interactive and provides a seamless experience for consuming YouTube content without a graphical user interface.
 
-## Getting Started
+## Main Technologies
 
-### Prerequisites
+- **Python 3:** The core language for the script.
+- **yt-dlp:** A powerful command-line tool to download videos and extract information from YouTube and other video sites.
+- **mpv:** A free and open-source media player used to play the videos.
 
-This tool requires the following to be installed on your system:
+## Features
+
+- **Unified Input:** The script uses a single interactive prompt to accept user input. It automatically detects whether the input is a video URL, a playlist URL, or a search query.
+- **Playlist Support:** Fetches all videos from a playlist and allows for interactive playback with controls for next, previous, and stop.
+- **Search Functionality:** Users can type a search query to get a list of the top 10 results from YouTube.
+- **Playback History:** Keeps a log of all played videos in `history.json`, which can be viewed with the `history` command.
+- **Caching:** Caches search results and playlist metadata to speed up subsequent requests. The cache is stored in the `cache/` directory and is valid for 24 hours.
+- **Offline Mode:** Videos can be downloaded to the `cache/` directory using the `download` command for offline playback.
+- **Configuration:** The script can be configured using the `config.json` file. Options include audio-only mode, video resolution, and history limit.
+- **Cookie Support:** The script can use a `cookies.txt` file to access private or age-restricted videos.
+
+## Building and Running
+
+### Dependencies
 
 - Python 3
-- mpv
-- yt-dlp
+- `yt-dlp`
+- `mpv`
 
-### Installation
+The script will attempt to automatically check for these dependencies and guide the user through the installation process if they are missing.
 
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   ```
-2. **Navigate to the project directory:**
-   ```bash
-   cd yt_cmd_video_player
-   ```
-3. **Run the script:**
-   ```bash
-   python yt_cmd_player.py
-   ```
+### Running the Script
+
+To run the script, execute the following command in your terminal:
+
+```bash
+python yt_cmd_player.py
+```
+
+This will start the interactive prompt. From there, you can enter a video URL, playlist URL, search query, or one of the following commands:
+
+- `history`: View your playback history.
+- `download <video-url>`: Download a video for offline playback.
+- `exit`: Exit the script.
 
 ## Contributing
 
-This project is now a Git repository, and contributions are welcome! If you would like to contribute, please follow these steps:
-
-1. Fork the repository on GitHub.
-2. Create a new branch for your feature or bug fix.
-3. Make your changes and commit them with a descriptive message.
-4. Push your changes to your fork.
-5. Create a pull request to the main repository.
-
+This project is a Git repository. Contributions are welcome. Please follow the standard fork-and-pull-request workflow.
