@@ -1,0 +1,5 @@
+cache/
+history.json
+__pycache__/
+*.pyc
+cookies.txt
