@@ -43,18 +43,6 @@ This will start the interactive prompt. From there, you can enter a video URL, p
 - `download <video-url>`: Download a video for offline playback.
 - `exit`: Exit the script.
 
-# Development Conventions
+# Contributing
 
-## Project Structure
-
-- `yt_cmd_player.py`: The main and only script file, containing all the logic for the application.
-- `config.json`: The configuration file. Users can modify this file to change the script's behavior.
-- `history.json`: Stores the playback history as a JSON array of objects, with each object containing the title and URL of a video.
-- `cookies.txt`: A standard Netscape cookie file. Users can place their cookies here to be used by `yt-dlp`.
-- `cache/`: This directory is used to store cached data. Search results and playlist metadata are stored as JSON files, and downloaded videos are stored as `.mkv` files.
-- `README.md`: The main documentation for the project.
-- `GEMINI.md`: This file, providing a detailed overview for AI-powered development.
-
-## Coding Style
-
-The script is written in a procedural style with a clear separation of concerns into functions. Each function has a specific purpose, such as loading the configuration, handling user input, or playing a video. The code is well-commented, and variable names are descriptive.
+This project is a Git repository. Contributions are welcome. Please follow the standard fork-and-pull-request workflow.

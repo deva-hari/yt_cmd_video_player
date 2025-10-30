@@ -28,29 +28,13 @@ This tool requires the following to be installed on your system:
    python yt_cmd_player.py
    ```
 
-## Features
+## Contributing
 
-- **Interactive Mode:** Simply run the script and enter a video URL, playlist URL, or search query into the prompt.
-- **Playlist Support:** Automatically detects and plays YouTube playlists with interactive controls (next, previous, stop).
-- **Search:** If your input is not a URL, the script will treat it as a search query and display the top 10 results.
-- **History:** Keeps a log of your played videos. Use the `history` command to view them.
-- **Offline Mode:** Download videos for offline playback using the `download` command.
-- **Caching:** Caches search results and playlist metadata to speed up subsequent requests.
-- **Configuration:** Customize settings like audio-only mode and video resolution in the `config.json` file.
-- **Cookie Support:** Can use a `cookies.txt` file to access private or age-restricted content.
+This project is now a Git repository, and contributions are welcome! If you would like to contribute, please follow these steps:
 
-## Usage
+1. Fork the repository on GitHub.
+2. Create a new branch for your feature or bug fix.
+3. Make your changes and commit them with a descriptive message.
+4. Push your changes to your fork.
+5. Create a pull request to the main repository.
 
-Run the script with:
-```bash
-python yt_cmd_player.py
-```
-
-This will start the interactive prompt. From there, you can do the following:
-
-- **Play a video:** Paste a YouTube video URL.
-- **Play a playlist:** Paste a YouTube playlist URL.
-- **Search for a video:** Type a search query.
-- **View history:** Type `history`.
-- **Download a video:** Type `download <video-url>`.
-- **Exit:** Type `exit`.
